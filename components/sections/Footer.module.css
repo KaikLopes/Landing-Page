@@ -142,6 +142,15 @@
   color: var(--text-muted);
 }
 
+.demo {
+  width: 100%;
+  text-align: center;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
 .legal {
   display: flex;
   gap: 1.5rem;

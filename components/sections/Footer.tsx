@@ -76,6 +76,9 @@ export function Footer() {
           <p className={styles.copy}>
             © {new Date().getFullYear()} Dr. Rafael Mendes. Todos os direitos reservados.
           </p>
+          <p className={styles.demo}>
+            Este site é um projeto demonstrativo. Todas as informações são fictícias.
+          </p>
           <div className={styles.legal}>
             <a href="#" className={styles.legalLink}>Política de Privacidade</a>
             <a href="#" className={styles.legalLink}>Termos de Uso</a>

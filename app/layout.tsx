@@ -22,6 +22,24 @@ export const metadata: Metadata = {
   description:
     "Odontologia premium em São Paulo. Lentes de contato dental, implantes e harmonização facial com excelência e cuidado personalizado.",
   keywords: ["odontologia", "implantes", "lentes de contato dental", "harmonização facial"],
+  openGraph: {
+    title: "Dr. Rafael Mendes | Odontologia de Excelência",
+    description:
+      "Odontologia premium em São Paulo. Lentes de contato dental, implantes e harmonização facial com excelência e cuidado personalizado.",
+    url: "https://dr-rafael-mendes.com",
+    siteName: "Dr. Rafael Mendes",
+    locale: "pt_BR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dr. Rafael Mendes | Odontologia de Excelência",
+    description:
+      "Odontologia premium em São Paulo. Lentes de contato dental, implantes e harmonização facial.",
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
