@@ -45,3 +45,6 @@ next-env.d.ts
 
 # Claude
 .claude/
+
+# Memory (AI context - don't commit)
+memory/
